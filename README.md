@@ -15,7 +15,7 @@ Each sample runs and is tested. All companies, people, figures, emails and docum
 
 | Project | Built with | What it shows |
 |---|---|---|
-| [Invoice email to Excel](https://github.com/ahranlabs/invoice-email-to-excel) | Python | Reads invoice emails and keeps an accounts-payable register in Excel: due dates from payment terms, no duplicates, unclear invoices flagged. 25 automated tests |
+| [Invoice email to Excel](https://github.com/ahranlabs/invoice-email-to-excel) | Python | Reads invoice emails and PDFs and keeps an accounts-payable register in Excel: tax, due dates from payment terms, totals checked, no duplicates, unclear invoices flagged. 49 automated tests |
 | [Warehouse KPI dashboard](https://github.com/ahranlabs/warehouse-kpi-dashboard) | Excel | On-time shipping, pick rate and pick accuracy against targets, week by week, with four charts and built-in checks. No macros |
 | [Invoice intake workflow](https://github.com/ahranlabs/invoice-intake-workflow-n8n) | n8n, Docker | The same intake as a workflow: a person reviews unclear invoices through an email form, and failed steps are retried and reported |
 | [3PL billing leakage finder](https://github.com/ahranlabs/3pl-billing-leakage-finder) | Python, LLM APIs | Reads client contracts with an AI model into checked rate cards, then matches a month of warehouse activity against the invoices: unbilled and over-billed charges, each with its evidence, in an Excel report. 14 automated tests |
